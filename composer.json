@@ -11,9 +11,10 @@
         "php": "^7.2",
         "fideloper/proxy": "^4.0",
         "laravel/framework": "^6.2",
-        "laravel/socialite": "^4.3",
         "laravel/tinker": "^2.0",
         "laravel/ui": "^1.2",
+        "ricbra/php-discogs-api": "^1.4",
+        "scriptotek/marc": "^2.1",
         "tymon/jwt-auth": "^1.0.0-beta.3@dev"
     },
     "require-dev": {

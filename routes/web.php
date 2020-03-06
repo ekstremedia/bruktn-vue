@@ -28,3 +28,6 @@ Auth::routes();
 Route::get('/home', 'HomeController@index')->name('home');
 
 Route::get('/makeAdmin', 'BruktnController@makeAdmin')->name('makeAdmin');
+
+Route::get('test', 'BruktnController@test')->name("test");
+Route::get('album', 'BruktnController@album')->name("test2");

@@ -5,3 +5,6 @@ Route::group(['prefix' => 'auth' , 'namespace' => 'Auth'], function () {
     Route::post('signout','SignOutController');
     Route::get('me','MeController');
 }); 
+
+Route::get('fetchScans', 'BarcodeController@fetchScans');
+Route::post('sendBarcode', 'BarcodeController@sendBarcode');

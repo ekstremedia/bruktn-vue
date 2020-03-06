@@ -17,6 +17,9 @@ Route::get('/', function () {
 Route::get('/cd', function () {
     return view('home');
 });
+Route::get('/user/dashboard', function () {
+    return view('home');
+});
 
 Route::get('/home', 'HomeController@index')->name('home');
 

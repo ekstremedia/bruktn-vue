@@ -1,0 +1,10 @@
+# Composer
+composer create-project laravel/laravel bruktn --prefer-dist
+composer require laravel/socialite
+composer require laravel/ui
+
+php artisan ui vue --auth
+npm install && npm run dev
+php artisan ui bootstrap --auth
+
+ factory(App\User::class)->create(['name' => 'Terje Nesthus', 'email'=>'terjen@gmail.com', 'password' => bcrypt('password')]);

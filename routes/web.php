@@ -20,6 +20,9 @@ Route::get('/cd', function () {
 Route::get('/user/dashboard', function () {
     return view('home');
 });
+Route::get('/randomcd', function () {
+    return view('home');
+});
 
 Route::get('/home', 'HomeController@index')->name('home');
 
@@ -29,5 +32,9 @@ Route::get('/home', 'HomeController@index')->name('home');
 
 Route::get('/makeAdmin', 'BruktnController@makeAdmin')->name('makeAdmin');
 
-Route::get('test', 'BruktnController@test')->name("test");
-Route::get('album', 'BruktnController@album')->name("test2");
+Route::get('test', 'AlbumController@test')->name("test");
+Route::get('test2', 'AlbumController@test2')->name("test2");
+Route::get('testDel', 'AlbumController@testDel')->name("testDel");
+Route::get('saveAlbum', 'AlbumController@saveAlbum')->name("saveAlbum");
+Route::get('album', 'AlbumController@album')->name("test2");
+Route::get('randomCD', 'AlbumController@randomCD')->name("randomCD");

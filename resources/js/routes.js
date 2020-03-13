@@ -3,6 +3,7 @@ import ListCd from './components/cd/ListCd';
 import Login from './components/auth/Login';
 import UserDashboard from './components/user/Dashboard';
 import ScanBarcode from './components/scan/ScanBarcodes';
+import RandomCd from './components/cd/RandomCd';
 import store from './store'
 
     export default [
@@ -15,6 +16,11 @@ import store from './store'
         path: '/cd',
         name: 'listcd',
         component: ListCd,
+    },
+    {
+        path: '/randomcd',
+        name: 'randomcd',
+        component: RandomCd,
     },
     {
         path: '/login',

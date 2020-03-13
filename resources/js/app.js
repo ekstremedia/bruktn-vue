@@ -39,6 +39,7 @@ Vue.use(require('vue-moment'), {
 })
 
 
+import CdComponent from './components/cd/CdComponent.vue';
 import Navbar from './components/site/Navbar.vue';
 import Navmenu from './components/site/Navmenu.vue';
 import Login from './components/auth/Login.vue';
@@ -46,6 +47,7 @@ import ScanBarcodes from './components/scan/ScanBarcodes.vue';
 import VueBarcode from '@chenfengyuan/vue-barcode';
 
 
+Vue.component('cdcomponent', CdComponent);
 Vue.component('navbar', Navbar);
 Vue.component('navmenu', Navmenu);
 Vue.component('login', Login);

@@ -13,10 +13,10 @@
 <!-- App.vue -->
             <navbar></navbar>
             <v-content class="mx-4 mb-4">
+                <transition name="fader" mode="out-in">
                 <router-view></router-view>
+                </transition>
               </v-content>
-
-
         </v-app>
         <script src="{{ url('js/app.js')}}"></script>
     </body>

@@ -7,7 +7,10 @@ use App\Barcode;
 class BarcodeController extends Controller
 {
     public function fetchScans() {
-        return  Barcode::orderBy('created_at','desc')->take(15)->get();        
+        return  Barcode::orderBy('created_at','desc')->take(10)->get();        
+    }
+    public function fetchAllScans() {
+        return  Barcode::orderBy('created_at','desc')->get();        
     }
     
     public function sendAndFetchScan(Request $request) {
@@ -47,7 +50,7 @@ class BarcodeController extends Controller
         $bc->scanned_by = $user;
         $bc->save();
 
-        $all_barcodes = Barcode::orderBy('created_at','desc')->take(15)->get();        
+        $all_barcodes = Barcode::orderBy('created_at','desc')->take(10)->get();        
 
         return response()->json(["ok" => $all_barcodes]);
         }

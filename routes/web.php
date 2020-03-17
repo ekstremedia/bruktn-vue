@@ -17,6 +17,9 @@ Route::get('/', function () {
 Route::get('/cd', function () {
     return view('home');
 });
+Route::get('/scan/barcodes', function () {
+    return view('home');
+});
 Route::get('/user/dashboard', function () {
     return view('home');
 });
@@ -38,3 +41,5 @@ Route::get('testDel', 'AlbumController@testDel')->name("testDel");
 Route::get('saveAlbum', 'AlbumController@saveAlbum')->name("saveAlbum");
 Route::get('album', 'AlbumController@album')->name("test2");
 Route::get('randomCD', 'AlbumController@randomCD')->name("randomCD");
+Route::get('getCDs', 'AlbumController@getCDs')->name("getCDs");
+Route::get('getCD/{id}', 'AlbumController@getCDid')->name("getCD");

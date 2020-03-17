@@ -89,9 +89,23 @@ class AlbumController extends Controller
         ->first();
         return $cd;
       }
+    public function getCDid($id) {
+        $cd = Album::where('id', $id)
+        ->with('barcode')
+        ->with('track')
+        ->first();
+        return $cd;
+      }
+
+    public function getCDs() {
+        $cd = Album::with('barcode')
+        ->with('track')
+        ->get();
+        return $cd;
+      }
 
     public function saveAlbum() {
-        $cd = $this->getCd("ghp19"); //  Various - Idol
+        $cd = $this->getCd("0042282449924"); //  Various - Idol
             $album = new Album();
             @$album->title = $cd['title'];
             @$album->style = $cd['style'];

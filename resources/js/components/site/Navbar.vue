@@ -1,7 +1,9 @@
 <template>
     <v-card flat height="80px" tile>
         <v-toolbar dense color="blue lighten-4">
-            <v-toolbar-title class="mr-4" route to="/">Brukt'n</v-toolbar-title>
+            <router-link to="/">
+                <v-toolbar-title class="mr-4">Brukt'n</v-toolbar-title>
+            </router-link>
             <v-btn route to="/" class="mr-2" text color="blue darken-3"
                 >Heim</v-btn
             >
@@ -19,7 +21,8 @@
                     icon="compact-disc"
                     to="/"
                     class="mr-2"
-                /> Random CD
+                />
+                Random CD
             </v-btn>
             <v-btn
                 to="/user/dashboard"

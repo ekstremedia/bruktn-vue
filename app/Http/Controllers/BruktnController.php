@@ -50,7 +50,9 @@ class BruktnController extends Controller
     return $userId;
     }
 
-
+    public function getUsers() {
+        return User::all();
+    }
       
 
 }

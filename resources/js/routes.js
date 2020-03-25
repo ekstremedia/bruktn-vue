@@ -1,9 +1,10 @@
 import Welcome from './components/site/Welcome';
 import ListCd from './components/cd/ListCd';
 import Login from './components/auth/Login';
-import UserDashboard from './components/user/Dashboard';
+import UserDashboard from './components/auth/Dashboard';
 import ScanBarcode from './components/scan/ScanBarcodes';
 import RandomCd from './components/cd/RandomCd';
+import AdminPanel from './components/auth/AdminPanel';
 import store from './store'
 
     export default [
@@ -36,6 +37,11 @@ import store from './store'
         path: '/scan/barcode',
         name: 'barcode',
         component: ScanBarcode,
+    },
+    {
+        path: '/auth/panel',
+        name: 'admin-panel',
+        component: AdminPanel,
     },
     {
         path: '/user/dashboard',

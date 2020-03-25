@@ -1,5 +1,5 @@
 <template>
-    <v-card flat height="80px" tile>
+    <v-card flat tile>
         <v-toolbar dense color="blue lighten-4">
             <router-link to="/">
                 <v-toolbar-title class="mr-4">Brukt'n</v-toolbar-title>

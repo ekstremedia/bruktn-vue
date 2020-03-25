@@ -9,3 +9,4 @@ Route::group(['prefix' => 'auth' , 'namespace' => 'Auth'], function () {
 Route::get('fetchScans', 'BarcodeController@fetchScans');
 Route::get('fetchAllScans', 'BarcodeController@fetchAllScans');
 Route::post('sendBarcode', 'BarcodeController@sendBarcode');
+Route::get('getUsers', 'BruktnController@getUsers');

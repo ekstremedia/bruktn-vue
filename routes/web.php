@@ -26,6 +26,9 @@ Route::get('/user/dashboard', function () {
 Route::get('/randomcd', function () {
     return view('home');
 });
+Route::get('/auth/panel', function () {
+    return view('home');
+});
 
 Route::get('/home', 'HomeController@index')->name('home');
 
